@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 262" width="576" height="262" style="color:#D2545A" role="img" aria-label="Нонна">
+<title>Нонна</title>
+<g transform="translate(-450 -326)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke-width="31">
+    <path d="M470 350 C468 420 471 500 474 568"/><path d="M586 346 C585 420 578 500 571 566"/><path d="M472 463 C508 459 548 457 584 459"/>
+    <ellipse cx="647" cy="521" rx="23" ry="24"/>
+    <path d="M722 486 C721 512 722 540 723 564"/><path d="M777 484 C778 512 778 540 779 564"/><path d="M724 526 C742 524 760 524 777 524"/>
+    <path d="M822 486 C821 512 822 540 823 564"/><path d="M878 484 C879 512 879 540 880 564"/><path d="M824 526 C842 524 860 524 878 524"/>
+    <path d="M984 500 C968 480 936 482 928 514 C920 548 944 568 966 560 C980 554 986 538 987 522"/><path d="M990 486 C988 516 988 546 1006 566"/>
+  </g>
+</g>
+</svg>

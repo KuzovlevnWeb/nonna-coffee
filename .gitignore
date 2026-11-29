@@ -1,0 +1,17 @@
+# Референс Plumy с Behance — чужие материалы, только для работы, не публикуем
+/reff/
+
+# Зависимости и сборка (дублирует site/.gitignore на случай запуска из корня)
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Секреты
+.env*
+!.env.example
+
+# Служебное
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
